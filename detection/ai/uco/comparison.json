@@ -1,0 +1,398 @@
+{
+ "person_spread_2": {
+  "tempo": 0.1670034232098411,
+  "amount": 0.08572129660127795,
+  "form": 1.4562570020367434
+ },
+ "person_spread_27": {
+  "tempo": 0.41497313323401563,
+  "amount": 0.1476996027813566,
+  "form": 1.4562570020367434
+ },
+ "seeds": [
+  20261130,
+  1,
+  2,
+  3
+ ],
+ "configs": {
+  "shipped": [
+   {
+    "approved_graded_5": "136 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      2
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      2
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      2
+     ]
+    ],
+    "team_other_person_graded_5": "36 of 39",
+    "uco_unseen_people_good_reps_graded_5": "468 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "517 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "76 of 84",
+    "uco_score3_reps_marked_down": "5 of 18"
+   },
+   {
+    "approved_graded_5": "134 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      2
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      2
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      2
+     ]
+    ],
+    "team_other_person_graded_5": "36 of 39",
+    "uco_unseen_people_good_reps_graded_5": "431 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "512 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "76 of 84",
+    "uco_score3_reps_marked_down": "7 of 18"
+   },
+   {
+    "approved_graded_5": "134 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      4
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      2
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      2
+     ]
+    ],
+    "team_other_person_graded_5": "32 of 39",
+    "uco_unseen_people_good_reps_graded_5": "446 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "521 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "76 of 84",
+    "uco_score3_reps_marked_down": "6 of 18"
+   },
+   {
+    "approved_graded_5": "135 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      2
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      2
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      2
+     ]
+    ],
+    "team_other_person_graded_5": "33 of 39",
+    "uco_unseen_people_good_reps_graded_5": "458 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "506 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "74 of 84",
+    "uco_score3_reps_marked_down": "6 of 18"
+   }
+  ],
+  "27_person_spread": [
+   {
+    "approved_graded_5": "135 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      3
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      3
+     ]
+    ],
+    "team_other_person_graded_5": "36 of 39",
+    "uco_unseen_people_good_reps_graded_5": "504 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "507 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "76 of 84",
+    "uco_score3_reps_marked_down": "2 of 18"
+   },
+   {
+    "approved_graded_5": "135 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      3
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      2
+     ]
+    ],
+    "team_other_person_graded_5": "36 of 39",
+    "uco_unseen_people_good_reps_graded_5": "502 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "496 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "79 of 84",
+    "uco_score3_reps_marked_down": "2 of 18"
+   },
+   {
+    "approved_graded_5": "135 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      2
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      3
+     ]
+    ],
+    "team_other_person_graded_5": "36 of 39",
+    "uco_unseen_people_good_reps_graded_5": "501 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "513 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "77 of 84",
+    "uco_score3_reps_marked_down": "4 of 18"
+   },
+   {
+    "approved_graded_5": "135 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      2
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      3
+     ]
+    ],
+    "team_other_person_graded_5": "35 of 39",
+    "uco_unseen_people_good_reps_graded_5": "499 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "488 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "75 of 84",
+    "uco_score3_reps_marked_down": "3 of 18"
+   }
+  ],
+  "27_person_spread_plus_uco_reps": [
+   {
+    "approved_graded_5": "135 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      3
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      3
+     ]
+    ],
+    "team_other_person_graded_5": "33 of 39",
+    "uco_unseen_people_good_reps_graded_5": "506 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "508 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "77 of 84",
+    "uco_score3_reps_marked_down": "2 of 18"
+   },
+   {
+    "approved_graded_5": "134 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      3
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      2
+     ]
+    ],
+    "team_other_person_graded_5": "33 of 39",
+    "uco_unseen_people_good_reps_graded_5": "510 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "497 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "78 of 84",
+    "uco_score3_reps_marked_down": "2 of 18"
+   },
+   {
+    "approved_graded_5": "134 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      2
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      3
+     ]
+    ],
+    "team_other_person_graded_5": "33 of 39",
+    "uco_unseen_people_good_reps_graded_5": "511 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "511 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "76 of 84",
+    "uco_score3_reps_marked_down": "5 of 18"
+   },
+   {
+    "approved_graded_5": "134 of 136",
+    "pt_wrong_marked_down": "3 of 4",
+    "pt_wrong": [
+     [
+      "side_lying_abduction",
+      2,
+      2
+     ],
+     [
+      "side_lying_abduction",
+      10,
+      5
+     ],
+     [
+      "standing_knee_bend",
+      11,
+      3
+     ],
+     [
+      "standing_knee_bend",
+      12,
+      3
+     ]
+    ],
+    "team_other_person_graded_5": "33 of 39",
+    "uco_unseen_people_good_reps_graded_5": "506 of 534",
+    "uco_unseen_people_injected_errors_marked_down": "488 of 534",
+    "uco_reps_breaking_team_limits_marked_down": "76 of 84",
+    "uco_score3_reps_marked_down": "2 of 18"
+   }
+  ]
+ }
+}

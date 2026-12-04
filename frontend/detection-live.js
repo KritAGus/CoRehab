@@ -20,6 +20,7 @@ import { analyze, liveCue } from "./detection/engine.js";
 import { PoseSmoother } from "./detection/smooth.js";
 import { EXERCISES } from "./detection/exercises.js";
 import { scoreRep5, FIX_TEXT } from "./detection/score.js";
+import { aiScoreRep, AI_TIPS } from "./detection/ai-grade.js";
 import { guideFor, guidePose, repSpeech } from "./detection/guide.js";
 import { checkPosition, setupTip, targetZone } from "./detection/position.js";
 import { TO_TRACKER, trackerId, errorName, toApiResult } from "./detection/corehab-map.js";
@@ -32,7 +33,11 @@ const CAM_SCREENS = ["setup", "intro", "exercise", "after"];   // keep the camer
 
 const BONES = [["shoulder", "hip"], ["hip", "knee"], ["knee", "ankle"], ["ankle", "heel"], ["heel", "toe"], ["ankle", "toe"]];
 
+// Which grader scores the reps: "ai" (trained good-rep model, default) or "rules" (?grader=rules).
+const GRADER = /[?&]grader=rules\b/.test(location.search) ? "rules" : "ai";
+
 const CAM = {
+  compare: {},        // per exercise: [{ai, rules, deviation, worst}] for every rep, for comparing the two graders
   enabled: !/[?&]camera=0\b/.test(location.search) && !!navigator.mediaDevices?.getUserMedia && location.protocol !== "file:",
   stream: null, landmarker: null, starting: null, failed: false, looping: false,
   video: document.createElement("video"), canvas: document.createElement("canvas"),
@@ -281,8 +286,14 @@ function onFrame(f, t) {
   CAM.lastRepEnd = reps[reps.length - 1].t_end;
   if (S.paused || S.ending || S.resting) return;
   for (const rep of reps) {
-    const sc = scoreRep5(rep, trackerId(CAM.exId));
+    // The grade comes from the trained good-rep model (detection/ai-grade.js). The rule-based
+    // score (score.js) is kept beside it for comparison, and takes over with ?grader=rules
+    // or for an exercise the model doesn't know.
+    const rule = scoreRep5(rep, trackerId(CAM.exId));
+    const ai = GRADER === "ai" ? aiScoreRep(rep, trackerId(CAM.exId), r.signal) : null;
+    const sc = ai?.score != null ? ai : rule;
     CAM.scores.push(sc.score);
+    (CAM.compare[CAM.exId] ??= []).push({ ai: ai?.score ?? null, rules: rule.score, p_wrong: ai?.p_wrong ?? null, deviation: ai?.deviation ?? null, worst: ai?.worst?.name ?? null });
     for (const e of rep.errors) { const k = errorName(e.id); CAM.errors[k] = (CAM.errors[k] || 0) + 1; }
     const fix = rep.errors.length ? (FIX_TEXT[rep.errors[0].id] ?? rep.errors[0].label) + "." : "";
     const reasons = [...new Set([...rep.errors.map((e) => e.id), ...sc.reasons])];
@@ -290,7 +301,7 @@ function onFrame(f, t) {
       reasons: [...(CAM.perEx[CAM.exId]?.reasons ?? []), ...reasons] };
     if (!a.camRep || !a.camRep(fix)) break;
     CAM.flash = { n: CAM.scores.length, score: sc.score, tip: tipFor(reasons), until: t + 3 };
-    say(repSpeech(CAM.scores.length, sc.score, reasons, FIX_TEXT), { urgent: true });
+    say(repSpeech(CAM.scores.length, sc.score, reasons, { ...AI_TIPS, ...FIX_TEXT }), { urgent: true });
   }
 }
 
@@ -359,7 +370,7 @@ function say(text, { urgent = false, gap = 1.5 } = {}) {
 CAM.say = say;
 
 const TIP = { much_less_movement: "Go a little further", less_movement: "Go a little further", much_quicker: "Slow down" };
-function tipFor(reasons) { const r = reasons[0]; return r ? FIX_TEXT[r] ?? TIP[r] ?? "" : ""; }
+function tipFor(reasons) { const r = reasons[0]; return r ? FIX_TEXT[r] ?? TIP[r] ?? AI_TIPS[r] ?? "" : ""; }
 
 // Per frame: where the guide is, and live spoken cues during the rep.
 //   stuck short of the target for 0.7 s -> "A little further"
@@ -520,14 +531,15 @@ CAM.summaryHtml = function (exerciseId) {
   return `<div class="card crscore" role="status" aria-label="Form score ${avg.toFixed(1)} out of 5">
    <div class="crs-top"><span class="crs-stars">${[0, 1, 2, 3, 4].map((i) => star(i < st)).join("")}</span><b>${avg.toFixed(1)}<small> / 5</small></b></div>
    <div class="crs-reps">${d.scores.map((v) => `<i class="s${v >= 5 ? 5 : v >= 3 ? 3 : 1}">${v}</i>`).join("")}</div>
-   <p>${tip}</p></div>`;
+   <p>${tip}</p>
+   <small class="crs-by">${GRADER === "ai" ? "Graded by the AI model trained on PT-approved reps (prototype, not a clinical score)" : "Graded by the rule-based score"}</small></div>`;
 };
 style.textContent += `.crscore{margin-top:20px;padding:22px 26px;display:flex;flex-direction:column;gap:12px}
 .crs-top{display:flex;align-items:center;gap:18px}.crs-top b{font-size:40px;font-weight:700}.crs-top small{font-size:22px;color:var(--ink-muted)}
 .crs-stars{display:flex;gap:2px}.crs-reps{display:flex;flex-wrap:wrap;gap:6px}
 .crs-reps i{font-style:normal;width:38px;height:38px;border-radius:9px;display:grid;place-items:center;font-weight:700;font-size:18px;color:#0E1116}
 .crs-reps .s5{background:#3CDC78}.crs-reps .s3{background:#FFBE3C}.crs-reps .s1{background:#FF8A80}
-.crscore p{margin:0;font-size:21px;font-weight:600}`;
+.crscore p{margin:0;font-size:21px;font-weight:600}.crs-by{font-size:15px;color:var(--ink-muted)}`;
 
 // ---------- results for POST /api/result ----------
 // form_scores: one value 0-1 per rep (1-5 score mapped: 5 -> 1.0, 3 -> 0.5, 1 -> 0.0).
@@ -542,5 +554,6 @@ CAM._analyzeFrames = (exerciseId, frames, view = "side", op = "right") => {
   return analyze(frames, ex, { view, op, good: op === "left" ? "right" : "left", facing: 1, prefer: op }, {});
 };
 CAM.TO_TRACKER = TO_TRACKER;
+CAM.grader = GRADER;
 
 app()?.render();

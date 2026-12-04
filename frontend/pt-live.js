@@ -135,6 +135,17 @@
       <div class="form f2">${cap('sets', 5)}${cap('reps', 15)}</div>
       <p class="hint">These values also cap weekly increases. Select only the standard unweighted movements the patient can perform with the app’s camera instructions.</p></div></div>`;
   }
+  // The PT sets the recovery goal at the visit; it decides which exercises and doses the plan builds toward.
+  async function setGoal(goal) {
+    try {
+      const r = await call('/api/goal', { patient_id: PTL.pid, goal });
+      const P = PTL.cache.profile[PTL.pid];
+      if (P) P.patient.goal = goal;
+      const b = document.getElementById('lvsave');
+      if (b) b.innerHTML = I().check + (r.drafted ? 'Goal saved · new weekly draft ready to review' : 'Goal saved');
+    } catch (e) { PTL.err = e.message; A().render(); }
+  }
+
   function visitView() {
     const P = PTL.cache.profile[PTL.pid];
     if (!P) return errBox();
@@ -147,6 +158,9 @@
     return head(P.patient, 'list', 'Step 2 of 3: clinic visit') + `<div class="vgrid"><div class="card pad">
       <div class="vcard"><div><h2>Clinic visit</h2><p class="sub" style="margin-top:2px">${fmt(new Date().toISOString())} · Riverside Physical Therapy</p></div><span class="vsave" id="lvsave">${I().check}Saved</span></div>
       ${kneeFields(P)}
+      <div class="vsec"><p class="eyebrow">Recovery goal</p><div class="form f2"><div class="fld"><label for="lv_goal">What the plan builds toward (sets the exercise targets)</label>
+        <select id="lv_goal">${!(PTL.goals || []).some(g => g.key === P.patient.goal) ? '<option value="" selected>Choose a goal</option>' : ''}${(PTL.goals || []).map(g => `<option value="${g.key}"${g.key === P.patient.goal ? ' selected' : ''}>${esc(g.label)}</option>`).join('')}</select></div>
+        <p class="hint" style="align-self:end;margin:0 0 10px">Changing it later makes a new weekly draft for you to review.</p></div></div>
       ${VFIELDS.map(([t, fs]) => `<div class="vsec"><p class="eyebrow">${t}</p><div class="form f3">${fs.map(field).join('')}</div></div>`).join('')}
       <div class="vsec"><p class="eyebrow">Goals and precautions</p><div class="form f2">${txt('goals_week6', 'Goals by week 6 (one per line; the patient sees these)', (f.goals_week6 || []).join('\n'))}${txt('precautions', 'Precautions (one per line)', (f.precautions || []).join('\n'))}</div></div>
       <div class="vsec"><div class="form">${txt('notes', 'Short notes (PT only)', f.notes || '')}</div></div></div>
@@ -500,6 +514,7 @@
   PTL.init = async function () {
     try { await call('/api/clinic'); } catch (e) { return; }      // no server: plain prototype
     PTL.live = true;
+    PTL.goals = await call('/api/goals').catch(() => []);
     const dev = document.getElementById('device');
     dev.addEventListener('click', ev => {
       const el = ev.target.closest('[data-lv]');
@@ -517,6 +532,7 @@
     dev.addEventListener('change', ev => {
       if (ev.target.id === 'ap_path') document.getElementById('ap_surgical_date').hidden = ev.target.value === 'general';
       if (ev.target.id === 'lv_kg_pathway') document.getElementById('lv_kg_details').hidden = ev.target.value !== 'general';
+      if (ev.target.id === 'lv_goal' && ev.target.value) { ev.stopPropagation(); setGoal(ev.target.value); return; }
       if (ev.target.dataset.lvf !== undefined) { clearTimeout(saveT); saveFindings(); } }, true);
     // Side nav "Patients" goes to the live list.
     dev.addEventListener('click', ev => {

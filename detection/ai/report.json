@@ -1,0 +1,3474 @@
+{
+ "p_limits": [
+  0.5,
+  0.8,
+  0.95
+ ],
+ "novelty_limits": [
+  2.5,
+  3.5,
+  5.0,
+  7.0
+ ],
+ "virtual_people_per_rep": 15,
+ "person_spread": {
+  "tempo": 0.415,
+  "amount": 0.1477,
+  "form": 1.4562570020367434
+ },
+ "person_spread_team_only": {
+  "tempo": 0.1670034232098411,
+  "amount": 0.08572129660127795,
+  "form": 1.4562570020367434
+ },
+ "person_spread_source": "UCOPhyRehab++ (Zenodo 10.5281/zenodo.17935737, CC BY 4.0)",
+ "configs": {
+  "one_class_only": {
+   "approved": [
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "knee_bend"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 4,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "depth"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 4,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "lean_back"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "lean_back"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 4,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "knee_at_stand"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "knee_at_stand"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "knee_at_stand"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 4,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "thigh_forward"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 4,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 4,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "body_rise"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 4,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 3,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 3,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "lift"
+    }
+   ],
+   "wrong": [
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 2,
+     "pt_label": "wrong: too high",
+     "grade": 5,
+     "p_wrong": null,
+     "deviation": 1.93,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 10,
+     "pt_label": "wrong: too high",
+     "grade": 5,
+     "p_wrong": null,
+     "deviation": 1.2,
+     "worst": "lift"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 11,
+     "pt_label": "wrong: trunk leans",
+     "grade": 3,
+     "p_wrong": null,
+     "deviation": 4.0,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 12,
+     "pt_label": "wrong: trunk leans",
+     "grade": 2,
+     "p_wrong": null,
+     "deviation": 6.9,
+     "worst": "trunk_lean"
+    }
+   ],
+   "new_person": [
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P01",
+     "reps_trained": 8,
+     "other_person_reps": 10,
+     "graded_5": 10,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P02",
+     "reps_trained": 10,
+     "other_person_reps": 8,
+     "graded_5": 0,
+     "graded_4": 0,
+     "graded_3_or_less": 8
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P01",
+     "reps_trained": 10,
+     "other_person_reps": 11,
+     "graded_5": 11,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P02",
+     "reps_trained": 11,
+     "other_person_reps": 10,
+     "graded_5": 1,
+     "graded_4": 3,
+     "graded_3_or_less": 6
+    }
+   ],
+   "summary": {
+    "approved_5": 127,
+    "approved_4": 7,
+    "approved_3_or_less": 2,
+    "approved_total": 136,
+    "wrong_marked_down": 2,
+    "wrong_total": 4,
+    "new_person_5": 22,
+    "new_person_total": 39
+   }
+  },
+  "wrong_reps_only": {
+   "approved": [
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 4,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "knee_bend"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 4,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 2,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 4,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 3,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 2,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "depth"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 4,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 3,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 4,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "lean_back"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 2,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "lean_back"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 4,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 4,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 3,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 3,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 4,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 4,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "knee_at_stand"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "knee_at_stand"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "knee_at_stand"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 4,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 2,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 2,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 4,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "thigh_forward"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 3,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 3,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 4,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "body_rise"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 4,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 3,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 4,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 3,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 3,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 4,
+     "worst": "lift"
+    }
+   ],
+   "wrong": [
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 2,
+     "pt_label": "wrong: too high",
+     "grade": 2,
+     "p_wrong": 0.99,
+     "deviation": 1.93,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 10,
+     "pt_label": "wrong: too high",
+     "grade": 5,
+     "p_wrong": 0.04,
+     "deviation": 1.2,
+     "worst": "lift"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 11,
+     "pt_label": "wrong: trunk leans",
+     "grade": 2,
+     "p_wrong": 0.97,
+     "deviation": 4.0,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 12,
+     "pt_label": "wrong: trunk leans",
+     "grade": 2,
+     "p_wrong": 1.0,
+     "deviation": 6.9,
+     "worst": "trunk_lean"
+    }
+   ],
+   "new_person": [
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P01",
+     "reps_trained": 8,
+     "other_person_reps": 10,
+     "graded_5": 8,
+     "graded_4": 1,
+     "graded_3_or_less": 1
+    },
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P02",
+     "reps_trained": 10,
+     "other_person_reps": 8,
+     "graded_5": 0,
+     "graded_4": 0,
+     "graded_3_or_less": 8
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P01",
+     "reps_trained": 10,
+     "other_person_reps": 11,
+     "graded_5": 11,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P02",
+     "reps_trained": 11,
+     "other_person_reps": 10,
+     "graded_5": 0,
+     "graded_4": 3,
+     "graded_3_or_less": 7
+    }
+   ],
+   "summary": {
+    "approved_5": 107,
+    "approved_4": 15,
+    "approved_3_or_less": 14,
+    "approved_total": 136,
+    "wrong_marked_down": 3,
+    "wrong_total": 4,
+    "new_person_5": 19,
+    "new_person_total": 39
+   }
+  },
+  "virtual_people_only": {
+   "approved": [
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "depth"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "lean_back"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "short_of_straight"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "knee_bend"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "thigh_forward"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "thigh_forward"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "knee_bend_top"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "trunk_move"
+    }
+   ],
+   "wrong": [
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 2,
+     "pt_label": "wrong: too high",
+     "grade": 5,
+     "p_wrong": null,
+     "deviation": 1.4,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 10,
+     "pt_label": "wrong: too high",
+     "grade": 5,
+     "p_wrong": null,
+     "deviation": 0.81,
+     "worst": "lift"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 11,
+     "pt_label": "wrong: trunk leans",
+     "grade": 5,
+     "p_wrong": null,
+     "deviation": 2.09,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 12,
+     "pt_label": "wrong: trunk leans",
+     "grade": 4,
+     "p_wrong": null,
+     "deviation": 2.65,
+     "worst": "trunk_lean"
+    }
+   ],
+   "new_person": [
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P01",
+     "reps_trained": 8,
+     "other_person_reps": 10,
+     "graded_5": 10,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P02",
+     "reps_trained": 10,
+     "other_person_reps": 8,
+     "graded_5": 5,
+     "graded_4": 3,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P01",
+     "reps_trained": 10,
+     "other_person_reps": 11,
+     "graded_5": 11,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P02",
+     "reps_trained": 11,
+     "other_person_reps": 10,
+     "graded_5": 10,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    }
+   ],
+   "summary": {
+    "approved_5": 136,
+    "approved_4": 0,
+    "approved_3_or_less": 0,
+    "approved_total": 136,
+    "wrong_marked_down": 1,
+    "wrong_total": 4,
+    "new_person_5": 36,
+    "new_person_total": 39
+   }
+  },
+  "both_augmentations": {
+   "approved": [
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "top_line"
+    },
+    {
+     "exercise": "glute_bridge",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 4,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "hip_lift"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "heel_slide",
+     "grade": 5,
+     "worst": "duration_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "depth"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "mini_squat",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "lean_back"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "short_of_straight"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sit_to_stand",
+     "grade": 5,
+     "worst": "trunk_lean_max"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "hip_forward"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "sitting_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "knee_bend"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "thigh_forward"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "thigh_forward"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "rise_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "step_up",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "excursion"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "lift"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "knee_bend_top"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "return_s"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_1"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_other"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "shape_2"
+    },
+    {
+     "exercise": "straight_leg_raise",
+     "grade": 5,
+     "worst": "trunk_move"
+    }
+   ],
+   "wrong": [
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 2,
+     "pt_label": "wrong: too high",
+     "grade": 3,
+     "p_wrong": 0.94,
+     "deviation": 1.4,
+     "worst": "lift"
+    },
+    {
+     "exercise": "side_lying_abduction",
+     "rep": 10,
+     "pt_label": "wrong: too high",
+     "grade": 5,
+     "p_wrong": 0.26,
+     "deviation": 0.81,
+     "worst": "lift"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 11,
+     "pt_label": "wrong: trunk leans",
+     "grade": 3,
+     "p_wrong": 0.93,
+     "deviation": 2.09,
+     "worst": "trunk_lean"
+    },
+    {
+     "exercise": "standing_knee_bend",
+     "rep": 12,
+     "pt_label": "wrong: trunk leans",
+     "grade": 3,
+     "p_wrong": 0.93,
+     "deviation": 2.65,
+     "worst": "trunk_lean"
+    }
+   ],
+   "new_person": [
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P01",
+     "reps_trained": 8,
+     "other_person_reps": 10,
+     "graded_5": 10,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "heel_slide",
+     "trained_on": "P02",
+     "reps_trained": 10,
+     "other_person_reps": 8,
+     "graded_5": 5,
+     "graded_4": 3,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P01",
+     "reps_trained": 10,
+     "other_person_reps": 11,
+     "graded_5": 11,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    },
+    {
+     "exercise": "seated_knee_extension",
+     "trained_on": "P02",
+     "reps_trained": 11,
+     "other_person_reps": 10,
+     "graded_5": 10,
+     "graded_4": 0,
+     "graded_3_or_less": 0
+    }
+   ],
+   "summary": {
+    "approved_5": 135,
+    "approved_4": 1,
+    "approved_3_or_less": 0,
+    "approved_total": 136,
+    "wrong_marked_down": 3,
+    "wrong_total": 4,
+    "new_person_5": 36,
+    "new_person_total": 39
+   }
+  }
+ },
+ "seed_range": {
+  "approved_5": [
+   135,
+   135
+  ],
+  "wrong_marked_down": [
+   3,
+   3
+  ],
+  "new_person_5": [
+   35,
+   36
+  ]
+ },
+ "exercises": {
+  "glute_bridge": {
+   "approved_reps": 12,
+   "people": 1,
+   "good_examples": 192,
+   "wrong_examples": 192,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "top_line",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "top_line",
+     0.59
+    ],
+    [
+     "excursion",
+     0.15
+    ],
+    [
+     "rise_s",
+     0.1
+    ],
+    [
+     "return_s",
+     0.09
+    ]
+   ]
+  },
+  "heel_slide": {
+   "approved_reps": 18,
+   "people": 2,
+   "good_examples": 288,
+   "wrong_examples": 288,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "knee_bend",
+    "hip_lift",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "rise_s",
+     0.4
+    ],
+    [
+     "hip_lift",
+     0.26
+    ],
+    [
+     "knee_bend",
+     0.17
+    ],
+    [
+     "excursion",
+     0.13
+    ]
+   ]
+  },
+  "mini_squat": {
+   "approved_reps": 11,
+   "people": 1,
+   "good_examples": 176,
+   "wrong_examples": 176,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "depth",
+    "trunk_lean",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "depth",
+     0.32
+    ],
+    [
+     "trunk_lean",
+     0.24
+    ],
+    [
+     "excursion",
+     0.23
+    ],
+    [
+     "rise_s",
+     0.11
+    ]
+   ]
+  },
+  "seated_knee_extension": {
+   "approved_reps": 21,
+   "people": 2,
+   "good_examples": 336,
+   "wrong_examples": 336,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "short_of_straight",
+    "lean_back",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "short_of_straight",
+     0.41
+    ],
+    [
+     "rise_s",
+     0.35
+    ],
+    [
+     "lean_back",
+     0.22
+    ],
+    [
+     "return_s",
+     0.01
+    ]
+   ]
+  },
+  "side_lying_abduction": {
+   "approved_reps": 8,
+   "people": 1,
+   "good_examples": 128,
+   "wrong_examples": 128,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "lift",
+    "pelvis_roll",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "excursion",
+     0.31
+    ],
+    [
+     "lift",
+     0.19
+    ],
+    [
+     "pelvis_roll",
+     0.18
+    ],
+    [
+     "rise_s",
+     0.16
+    ]
+   ]
+  },
+  "sit_to_stand": {
+   "approved_reps": 11,
+   "people": 1,
+   "good_examples": 176,
+   "wrong_examples": 176,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "knee_at_stand",
+    "trunk_lean_max",
+    "hands_on_thighs",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "hands_on_thighs",
+     0.27
+    ],
+    [
+     "trunk_lean_max",
+     0.2
+    ],
+    [
+     "knee_at_stand",
+     0.15
+    ],
+    [
+     "excursion",
+     0.14
+    ]
+   ]
+  },
+  "sitting_knee_bend": {
+   "approved_reps": 12,
+   "people": 1,
+   "good_examples": 192,
+   "wrong_examples": 192,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "knee_bend",
+    "hip_forward",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "hip_forward",
+     0.34
+    ],
+    [
+     "knee_bend",
+     0.23
+    ],
+    [
+     "duration_s",
+     0.17
+    ],
+    [
+     "excursion",
+     0.11
+    ]
+   ]
+  },
+  "standing_knee_bend": {
+   "approved_reps": 10,
+   "people": 1,
+   "good_examples": 160,
+   "wrong_examples": 160,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "knee_bend",
+    "thigh_forward",
+    "trunk_lean",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "thigh_forward",
+     0.3
+    ],
+    [
+     "trunk_lean",
+     0.23
+    ],
+    [
+     "rise_s",
+     0.16
+    ],
+    [
+     "knee_bend",
+     0.15
+    ]
+   ]
+  },
+  "step_up": {
+   "approved_reps": 21,
+   "people": 1,
+   "good_examples": 336,
+   "wrong_examples": 336,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "body_rise",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "duration_s",
+     0.48
+    ],
+    [
+     "body_rise",
+     0.36
+    ],
+    [
+     "excursion",
+     0.1
+    ],
+    [
+     "return_s",
+     0.03
+    ]
+   ]
+  },
+  "straight_leg_raise": {
+   "approved_reps": 12,
+   "people": 1,
+   "good_examples": 192,
+   "wrong_examples": 192,
+   "features": [
+    "duration_s",
+    "rise_s",
+    "return_s",
+    "excursion",
+    "lift",
+    "knee_bend_top",
+    "trunk_move",
+    "shape_1",
+    "shape_2",
+    "shape_other"
+   ],
+   "top_features": [
+    [
+     "trunk_move",
+     0.24
+    ],
+    [
+     "knee_bend_top",
+     0.23
+    ],
+    [
+     "excursion",
+     0.19
+    ],
+    [
+     "lift",
+     0.12
+    ]
+   ]
+  }
+ }
+}

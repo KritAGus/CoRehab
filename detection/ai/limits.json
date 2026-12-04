@@ -1,0 +1,135 @@
+{
+ "heel_slide": [
+  {
+   "measure": "hip_lift",
+   "op": ">",
+   "limit": 0.12,
+   "id": "hip_lifts"
+  },
+  {
+   "measure": "rise_s",
+   "op": "<",
+   "limit": 0.8,
+   "id": "too_fast"
+  }
+ ],
+ "straight_leg_raise": [
+  {
+   "measure": "knee_bend_top",
+   "op": ">",
+   "limit": 13,
+   "id": "knee_bends"
+  },
+  {
+   "measure": "trunk_move",
+   "op": ">",
+   "limit": 8,
+   "id": "back_arches"
+  },
+  {
+   "measure": "lift",
+   "op": ">",
+   "limit": 72,
+   "id": "too_high"
+  }
+ ],
+ "sitting_knee_bend": [
+  {
+   "measure": "hip_forward",
+   "op": ">",
+   "limit": 0.1,
+   "id": "slides_forward"
+  }
+ ],
+ "standing_knee_bend": [
+  {
+   "measure": "thigh_forward",
+   "op": ">",
+   "limit": 20,
+   "id": "thigh_swings"
+  },
+  {
+   "measure": "trunk_lean",
+   "op": ">",
+   "limit": 4,
+   "id": "trunk_leans"
+  }
+ ],
+ "seated_knee_extension": [
+  {
+   "measure": "short_of_straight",
+   "op": ">",
+   "limit": 18,
+   "id": "not_straight"
+  },
+  {
+   "measure": "rise_s",
+   "op": "<",
+   "limit": 0.6,
+   "id": "kicks_fast"
+  },
+  {
+   "measure": "lean_back",
+   "op": ">",
+   "limit": 10,
+   "id": "leans_back"
+  }
+ ],
+ "sit_to_stand": [
+  {
+   "measure": "hands_on_thighs",
+   "op": ">",
+   "limit": 0.3,
+   "id": "pushes_hands"
+  },
+  {
+   "measure": "trunk_lean_max",
+   "op": ">",
+   "limit": 62,
+   "id": "leans_far"
+  }
+ ],
+ "mini_squat": [
+  {
+   "measure": "depth",
+   "op": ">",
+   "limit": 72,
+   "id": "too_deep"
+  },
+  {
+   "measure": "trunk_lean",
+   "op": ">",
+   "limit": 36,
+   "id": "trunk_leans"
+  }
+ ],
+ "step_up": [],
+ "glute_bridge": [
+  {
+   "measure": "top_line",
+   "op": ">",
+   "limit": 195,
+   "id": "arches"
+  },
+  {
+   "measure": "top_line",
+   "op": "<",
+   "limit": 165,
+   "id": "partial"
+  }
+ ],
+ "side_lying_abduction": [
+  {
+   "measure": "pelvis_roll",
+   "op": ">",
+   "limit": 15,
+   "id": "hip_rolls"
+  },
+  {
+   "measure": "lift",
+   "op": ">",
+   "limit": 45,
+   "id": "too_high"
+  }
+ ]
+}

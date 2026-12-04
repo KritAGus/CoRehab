@@ -408,7 +408,7 @@ def weekly_summary(con, patient_id, week_end=None, days=7):
     s, e = start.isoformat(), end.isoformat()
 
     checkins = [dict(r) for r in con.execute(
-        "SELECT date, pain_today, pain_location, action, pain_end, bothered_json, stopped_early, worry_json, next_morning FROM checkins"
+        "SELECT date, pain_today, pain_location, action, pain_end, bothered_json, stopped_early, worry_json, end_note, next_morning FROM checkins"
         " WHERE patient_id=? AND date BETWEEN ? AND ? ORDER BY date",
         (patient_id, s, e)).fetchall()]
     patient = con.execute("SELECT * FROM patients WHERE patient_id=?", (patient_id,)).fetchone()
@@ -483,6 +483,10 @@ def weekly_summary(con, patient_id, week_end=None, days=7):
         "planned_days": 7 - len(rest_days(con, patient_id)),
         "exercises": exercises,
         "alerts": alerts,
+        # What the patient wrote or said (after an exercise, or at the end of the session), for the PT and the AI draft.
+        "patient_notes": [{"date": l["date"], "exercise": EXERCISES.get(l["exercise_id"], l["exercise_id"]), "text": l["note"]}
+                          for l in logs if (l.get("note") or "").strip()]
+                         + [{"date": c["date"], "exercise": None, "text": c["end_note"]} for c in checkins if (c.get("end_note") or "").strip()],
     }
 
 
@@ -646,10 +650,15 @@ The PT decides; you only propose. Work toward the patient's goal, using the goal
 For each exercise in the plan choose: progress, hold, easier, or pause. You may also add ONE exercise
 from the goal's target program that is not in the plan (action "add"), only after a good week.
 Never progress or add after pain of 7 or more; safety comes before the goal.
-Keep reps between 1 and 15 and sets between 0 and 5.
+Keep reps between 1 and 15 and sets between 0 and 5. Make an exercise harder by at most +2 reps or +1 set a week.
 Return JSON: {"direction":"harder|same|lighter|mixed","explanation":"2-3 plain sentences for the patient",
 "items":[{"exercise_id","exercise_name","action","before","sets","reps","reason"}],"note_for_pt":"..."}
 A rule-based draft is included as a starting point; change it only with a clear reason.
+How to read the summary: form_avg is the camera's form score per rep averaged over the week (0 = poor, 1 = matches
+the PT's recordings; under 0.6 is poor, over 0.8 is good); form_trend is late-week minus early-week form;
+error_counts are form errors the camera saw (e.g. knee_valgus = knee caves in, trunk_lean, partial_rom = not the
+full range); feeling_counts are the patient's own "easy / just right / too hard" after each session; patient_notes
+are their own words. Name the evidence (numbers, errors, notes) in each reason and in note_for_pt.
 
 Goal target program:
 {targets}
@@ -784,8 +793,33 @@ def llm_draft(summary, rules, model=None):
     return out
 
 
+MAX_STEP_REPS = 3   # an AI draft may add at most this many reps (or one set) to an exercise in a week
+
+
+def _progress_block(ex, summary):
+    """Why this exercise must not be made harder this week (None = allowed). Hard limits on any draft, AI included;
+    looser than the rules' own readiness test, so the AI keeps room for judgement."""
+    feel = ex.get("feeling_counts") or {}
+    if (ex.get("pain_after_max") or 0) >= STOP_PAIN:
+        return f"pain reached {ex['pain_after_max']}/10"
+    if any(a["tier"] == "urgent" for a in summary.get("alerts", [])):
+        return "there was an urgent alert this week"
+    if ex["days_done"] < MIN_DAYS:
+        return f"done on only {ex['days_done']} days"
+    if feel.get("too_hard", 0) >= TOO_HARD_DAYS:
+        return f"it felt too hard {feel['too_hard']} times"
+    if ex["form_avg"] is not None and ex["form_avg"] < EASIER_FORM:
+        return f"form was {ex['form_avg']}"
+    pain = _pain_signal(ex, summary)
+    if pain is not None and pain > EASIER_PAIN:
+        return f"pain after was {pain}/10"
+    return None
+
+
 def validate_draft(draft, summary, fallback):
-    """Code check: known exercises, valid actions and doses, adds only from the goal, no progress after pain >= 7."""
+    """Code check on an AI draft. A malformed draft (unknown exercise, bad action or dose, add from outside the goal)
+    is thrown away for the rules draft. A well-formed draft that makes something harder when the week says not to
+    is corrected item by item (kept at the same dose, or the new exercise left out) and the PT is told what changed."""
     in_plan = {e["exercise_id"]: e for e in summary["exercises"]}
     goal_ids = set(GOALS[fallback["goal"]]["targets"])
     items = draft.get("items") if isinstance(draft, dict) else None
@@ -799,14 +833,44 @@ def validate_draft(draft, summary, fallback):
             return fallback
         if action != "add" and eid not in in_plan:
             return fallback
-        if not (0 <= int(it.get("sets", -1)) <= 5 and 0 <= int(it.get("reps", -1)) <= MAX_REPS):
-            return fallback
-        if action == "progress" and (in_plan[eid]["pain_after_max"] or 0) >= STOP_PAIN:
+        try:
+            if not (0 <= int(it.get("sets", -1)) <= 5 and 0 <= int(it.get("reps", -1)) <= MAX_REPS):
+                return fallback
+        except (TypeError, ValueError):
             return fallback
         it["exercise_name"] = EXERCISES.get(eid, it.get("exercise_name", eid))
-    return {**fallback, "source": "llm", "items": items, "direction": draft["direction"],
+    corrections, kept = [], []
+    week_blocks = [b for b in (_progress_block(e, summary) for e in summary["exercises"]) if b]
+    if summary.get("days_checked_in", 0) < MIN_DAYS:
+        week_blocks.append(f"only {summary.get('days_checked_in', 0)} check-ins")
+    for it in items:
+        if it["action"] == "progress":
+            sets, reps = (int(x) for x in in_plan[it["exercise_id"]]["planned"].split(" x "))
+            why = _progress_block(in_plan[it["exercise_id"]], summary)
+            if why:
+                it.update(action="hold", sets=sets, reps=reps,
+                          reason=f"Kept the same because {why}. (AI suggested harder; code check)")
+                corrections.append(f"{it['exercise_name']} kept the same ({why})")
+            elif int(it["reps"]) > reps + MAX_STEP_REPS or int(it["sets"]) > sets + 1:
+                asked = f"{it['sets']} x {it['reps']}"
+                it.update(sets=min(int(it["sets"]), sets + 1), reps=min(int(it["reps"]), reps + MAX_STEP_REPS))
+                corrections.append(f"{it['exercise_name']} step limited to {it['sets']} x {it['reps']} (AI asked {asked})")
+        if it["action"] == "add" and week_blocks:
+            corrections.append(f"{it['exercise_name']} not added ({week_blocks[0]})")
+            continue
+        kept.append(it)
+    acts = {i["action"] for i in kept}
+    direction = draft["direction"]
+    if corrections:
+        direction = ("mixed" if "progress" in acts or "add" in acts else "lighter") if acts & {"easier", "pause"} else \
+                    ("harder" if acts & {"progress", "add"} else "same")
+    note = draft.get("note_for_pt", fallback["note_for_pt"]) or ""
+    if corrections:
+        note = (note + " " if note else "") + "Code check changed the AI draft: " + "; ".join(corrections) + \
+            ". The message for the patient was written before this change; edit it if needed."
+    return {**fallback, "source": "llm", "items": kept, "direction": direction,
             "explanation": draft.get("explanation") or fallback["explanation"],
-            "note_for_pt": draft.get("note_for_pt", fallback["note_for_pt"])}
+            "note_for_pt": note, "corrections": corrections}
 
 
 def create_adjustment_request(con, patient_id, week_end=None, use_llm=True):

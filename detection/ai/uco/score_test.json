@@ -1,0 +1,41 @@
+{
+ "heel_slide": {
+  "reps": 213,
+  "scores": {
+   "3": 5,
+   "4": 94,
+   "5": 114
+  },
+  "mae_model": 0.445,
+  "mae_always_average": 0.536,
+  "r": 0.32,
+  "exact_after_rounding": "137 of 213",
+  "exact_if_always_most_common": "114 of 213"
+ },
+ "seated_knee_extension": {
+  "reps": 206,
+  "scores": {
+   "3": 10,
+   "4": 103,
+   "5": 93
+  },
+  "mae_model": 0.496,
+  "mae_always_average": 0.546,
+  "r": 0.28,
+  "exact_after_rounding": "115 of 206",
+  "exact_if_always_most_common": "103 of 206"
+ },
+ "straight_leg_raise": {
+  "reps": 217,
+  "scores": {
+   "3": 15,
+   "4": 114,
+   "5": 88
+  },
+  "mae_model": 0.492,
+  "mae_always_average": 0.562,
+  "r": 0.33,
+  "exact_after_rounding": "119 of 217",
+  "exact_if_always_most_common": "114 of 217"
+ }
+}

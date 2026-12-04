@@ -1,0 +1,11 @@
+{
+ "source": "UCOPhyRehab++ (Zenodo 10.5281/zenodo.17935737, CC BY 4.0)",
+ "people": 27,
+ "reps": {
+  "heel_slide": 213,
+  "seated_knee_extension": 206,
+  "straight_leg_raise": 217
+ },
+ "tempo": 0.415,
+ "amount": 0.1477
+}

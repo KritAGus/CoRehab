@@ -245,3 +245,26 @@ def test_schedule_shows_visits_and_calls(api):
     api("/api/calls", {"patient_id": pid, "minutes": 9, "agreed": "All good"})
     _, s2 = api("/api/schedule")
     assert pid not in [c["patient_id"] for c in s2["calls_to_make"]] and s2["call_history"][0]["agreed"] == "All good"
+
+
+def test_pt_sets_goal_at_visit(api):
+    # New patient: the goal the PT picks decides the first plan's goal.
+    _, r = api("/api/register", {"name": "Nina Goal", "dob": "1952-02-02", "phone": "9", "surgery_date": "2026-11-01"})
+    pid = r["patient_id"]
+    _, g = api("/api/goal", {"patient_id": pid, "goal": "stairs"})
+    assert g == {"ok": True, "drafted": False}
+    _, prof = api(f"/api/profile?patient_id={pid}")
+    assert prof["patient"]["goal"] == "stairs"
+    # Patient with a plan and sessions: a goal change makes a new weekly draft for the PT.
+    _, g = api("/api/goal", {"patient_id": "walter", "goal": "stairs"})
+    assert g["drafted"]
+    _, req = api("/api/request?patient_id=walter&status=pending")
+    assert req["request"]["request_id"] == g["request_id"] and req["request"]["draft"]["goal"] == "stairs"
+    code, _ = api("/api/goal", {"patient_id": "walter", "goal": "fly"})
+    assert code == 400
+
+
+def test_first_plan_uses_the_pt_goal():
+    import clinic
+    assert clinic.first_plan_rules(None, {"bend_deg": 85}, 2, "stairs")["goal"] == "stairs"
+    assert clinic.first_plan_rules({"answers": {"goal": "walk"}}, {}, 2, "")["goal"] == "walk"   # older patients: intake goal

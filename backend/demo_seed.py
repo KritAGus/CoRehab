@@ -9,13 +9,15 @@ Patients match the front-end prototype, with dates relative to today:
   ruth     Ruth Coleman    week ~5, steady                              -> on track
   thomas   Thomas Reed     finished the program                         -> discharged
 Sessions use the same functions as the app (check-in -> exercise results -> end of session).
-There is no camera data, so form scores are empty; feelings and pain come from the "patient".
+Form scores and form errors look like the camera's (0-1 per rep, error names from simulate.ERRORS);
+feelings, pain and notes come from the "patient".
 """
 import datetime as dt
 import random
 
 import clinic
 import rehab_node as rn
+from simulate import ERRORS
 
 PT = "Dana Reyes, PT"
 IDS = ["walter", "frank", "dorothy", "george", "maria", "ruth", "thomas"]
@@ -34,9 +36,22 @@ def _plan(items):
     return [{"exercise_id": e, "exercise_name": rn.EXERCISES[e], "sets": s, "reps": r} for e, s, r in items]
 
 
+def _camera(rng, eid, reps, form):
+    """Camera-like result: one 0-1 form score per rep, and form errors when form is poor."""
+    scores = [round(max(0.0, min(1.0, form - 0.004 * r + rng.gauss(0, 0.04))), 2) for r in range(reps)]
+    avg = sum(scores) / len(scores)
+    errors = {}
+    if avg < 0.75:
+        for name in rng.sample(ERRORS[eid], k=min(len(ERRORS[eid]), 1 + (avg < 0.6))):
+            errors[name] = rng.randint(1, max(1, round((0.8 - avg) * 20)))
+    return scores, errors
+
+
 def _play(con, rng, pid, start, end, pain0=4.0, pain_drop=0.15, easy_p=0.35, hard_p=0.05, skip_p=0.08,
-          flare_day=None):
-    """Play out sessions from start to end (dates), skipping rest days."""
+          flare_day=None, form=0.8, form_gain=0.02, special=None):
+    """Play out sessions from start to end (dates), skipping rest days.
+    special: {exercise_id: {"form": f, "hard_p": p, "notes": [...]}} for one exercise that goes differently."""
+    special = special or {}
     rest = set(rn.rest_days(con, pid))
     d = start
     while d <= end:
@@ -53,11 +68,16 @@ def _play(con, rng, pid, start, end, pain0=4.0, pain_drop=0.15, easy_p=0.35, har
             continue
         for ex in today["exercises"]:
             n = ex["sets"] * ex["target_reps"]
+            sp = special.get(ex["exercise_id"], {})
             r = rng.random()
-            feeling = "too_hard" if r < hard_p else "easy" if r < hard_p + easy_p else "just_right"
-            res = {"exercise_id": ex["exercise_id"], "sets_done": ex["sets"],
-                   "reps_done": n if feeling != "too_hard" else max(1, n - rng.randint(2, 6)),
-                   "form_scores": [], "feeling": feeling}
+            hp = sp.get("hard_p", hard_p)
+            feeling = "too_hard" if r < hp else "easy" if r < hp + easy_p else "just_right"
+            done = n if feeling != "too_hard" else max(1, n - rng.randint(2, 6))
+            scores, errors = _camera(rng, ex["exercise_id"], done, sp.get("form", form + form_gain * weeks))
+            res = {"exercise_id": ex["exercise_id"], "sets_done": ex["sets"], "reps_done": done,
+                   "form_scores": scores, "error_counts": errors, "feeling": feeling}
+            if sp.get("notes"):
+                res["note"] = sp["notes"].pop(0)
             if feeling == "too_hard":
                 res["pain_after"] = min(6, pain + rng.randint(1, 2))   # demo: only flare days are urgent
             rn.log_exercise(con, today["checkin_id"], res)
@@ -111,7 +131,10 @@ def seed_demo(con, today=None, reset=False):
     rn.set_plan(con, "walter", _plan(FIRST_PLAN), approved_by=PT, start_date=start.isoformat())
     _play(con, rng, "walter", start, monday - dt.timedelta(days=8), pain0=4.5, easy_p=0.4, hard_p=0.0)
     _weekly_cycle(con, "walter", start, monday - dt.timedelta(days=8))
-    _play(con, rng, "walter", monday - dt.timedelta(days=7), yesterday, pain0=2.2, easy_p=0.55, hard_p=0.0, skip_p=0)
+    _play(con, rng, "walter", monday - dt.timedelta(days=7), yesterday, pain0=2.2, easy_p=0.55, hard_p=0.0, skip_p=0,
+          form=0.9, form_gain=0.0,
+          special={"standing_knee_bend": {"form": 0.72, "hard_p": 0.25,
+                                          "notes": ["Had to hold the chair with both hands", "Leaned forward to get the bend"]}})
     rn.create_adjustment_request(con, "walter", (monday - dt.timedelta(days=1)).isoformat(), use_llm=False)
     clinic.schedule_visit(con, "walter", (monday + dt.timedelta(days=10)).isoformat(), "10:30", reason="Week 6 check")
 

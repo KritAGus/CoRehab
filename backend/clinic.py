@@ -665,7 +665,7 @@ def allowed_exercises(week):
     return {k: v for k, v in PROTOCOL.items() if (week or 0) >= v["from_week"]}
 
 
-def first_plan_rules(intake, findings, week):
+def first_plan_rules(intake, findings, week, goal=None):
     """Rule-based first plan: each exercise is chosen because of a visit finding, within the protocol."""
     f = findings or {}
     allowed = allowed_exercises(week)
@@ -710,7 +710,8 @@ def first_plan_rules(intake, findings, week):
             s, why = min(s, 2), why + " Lighter while the knee is still swollen."
         items.append({"exercise_id": eid, "exercise_name": rn.EXERCISES[eid], "action": "add", "before": None,
                       "sets": s, "reps": r, "reason": why})
-    goal = (intake or {}).get("answers", {}).get("goal") if intake else None
+    if goal not in rn.GOALS:   # the PT sets the goal at the visit; older patients may only have it from the intake
+        goal = (intake or {}).get("answers", {}).get("goal") if intake else None
     return {"source": "rules", "kind": "first", "goal": goal if goal in rn.GOALS else rn.DEFAULT_GOAL,
             "goal_label": rn.GOALS.get(goal, rn.GOALS[rn.DEFAULT_GOAL])["label"], "direction": "new",
             "explanation": "Your first home plan, based on your visit today.",
@@ -779,7 +780,7 @@ def create_first_plan_request(con, pid, use_llm=True):
         review = rn.create_adjustment_request(con, pid, use_llm=use_llm)
         return {**review, "week_post_op": None}
     if assessment["pathway"] == "replacement":
-        rules = first_plan_rules(intake, findings, week)
+        rules = first_plan_rules(intake, findings, week, p["goal"])
         draft = (llm_first_plan(intake, findings, week, rules) if use_llm else None) or dict(rules, ai_note=rn.ai_note(use_llm))
     else:
         week = None

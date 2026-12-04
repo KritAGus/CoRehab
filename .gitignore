@@ -6,3 +6,4 @@ sim_out/
 model_out/
 .env
 .pytest_cache/
+llm_out/
