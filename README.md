@@ -31,6 +31,8 @@ The LLM needs `OPENAI_API_KEY` in `backend/.env` (see `.env.example`). Without i
 
 ## Run it
 
+Needs Python 3.10+ (no other services). Node.js 18+ is only needed for the detection tests.
+
 ```
 cd backend
 pip install -r requirements.txt
