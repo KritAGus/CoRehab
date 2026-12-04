@@ -4,6 +4,10 @@ A home knee-rehab app that keeps patients and their physical therapist (PT) conn
 CMU 24-679 Designing and Prototyping AI Systems, Project 2, Fall 2026.
 Team: Lei Xiang, Pakin Kittithanyakorn, Krit Adireksarn, Kanticha Wongnongtaey, Shane Xiong.
 
+**Try it:** https://kritagus.github.io/CoRehab/frontend/ (sample data; the camera, rep counting and AI grading work in the browser). For the full system, see [Run it](#run-it).
+
+**Model:** [shanexf/homestretch-rep-grader](https://huggingface.co/shanexf/homestretch-rep-grader) · **Dataset:** [shanexf/homestretch-knee-rehab-reps](https://huggingface.co/datasets/shanexf/homestretch-knee-rehab-reps)
+
 ## What's here
 
 | Folder | What it is |
@@ -19,7 +23,7 @@ Team: Lei Xiang, Pakin Kittithanyakorn, Krit Adireksarn, Kanticha Wongnongtaey, 
 | Part | What it does | Where |
 |---|---|---|
 | Pose tracking | MediaPipe Pose tracks 33 body points live in the browser; video never leaves the device. | `frontend/detection-live.js` |
-| Rep grading | A trained model grades each rep 1-5 (gradient-boosted trees plus a one-class good-rep model, trained on 136 PT-approved reps with augmented data; person-to-person spread from 27 people in UCOPhyRehab++). Rules still count reps and give the live cues. `?grader=rules` switches back to the rule grade. | `frontend/detection/ai-grade.js`, `detection/ai/` |
+| Rep grading | A trained model grades each rep 1-5 (gradient-boosted trees plus a one-class good-rep model). It is trained on our own recordings, 14 clips of 2 team members with 140 reps labelled by a PT, plus augmented data whose person-to-person spread comes from 27 people in UCOPhyRehab++. Rules still count reps and give the live cues. `?grader=rules` switches back to the rule grade. | `frontend/detection/ai-grade.js`, `detection/ai/` |
 | Weekly plan (knee replacement) | An LLM drafts next week's plan from the week's pain, camera form scores, feelings and notes. Code checks every draft, and the PT approves each change. | `backend/rehab_node.py` |
 | Weekly plan (general knee) | Rules set every dose within the PT's limits; the LLM only ranks which new exercise to add. | `backend/knee_rules.py` |
 
